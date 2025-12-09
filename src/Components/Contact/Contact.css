@@ -1,0 +1,33 @@
+
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+  background: #0d0d0d;
+}
+
+.contact h2 {
+  font-size: 36px;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.contact p {
+  font-size: 18px;
+  color: #ccc;
+  margin: 5px 0;
+}
+
+.contact .btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ff00ff, #00ffff);
+  color: #000;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact .btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
